@@ -6,8 +6,6 @@ Your wedding day is a celebration of love, unity, and joy. With emotions running
 
 At **35framesphotography**, we believe in not just documenting events but in weaving a visual narrative of your love story. Whether it’s the bride’s radiant smile, the groom’s emotional vows, or the heartfelt embrace of family and friends, our team ensures no moment goes unnoticed.  
 
----
-
 #### What Makes 35framesphotography the Best Wedding Photographer in Bengaluru?  
 
 1. **Unmatched Expertise and Experience**  
@@ -22,8 +20,6 @@ At **35framesphotography**, we believe in not just documenting events but in wea
 4. **Passion for Perfection**  
    Every photograph we deliver reflects our commitment to excellence. Our passion for wedding photography shines through in our meticulous attention to detail, creative compositions, and expert post-processing.  
 
----
-
 #### The 35framesphotography Approach  
 
 1. **Pre-Wedding Consultation**  
@@ -34,8 +30,6 @@ At **35framesphotography**, we believe in not just documenting events but in wea
 
 3. **Post-Production Magic**  
    Editing is where the magic happens. Our post-production process enhances the beauty of your images, ensuring they are vibrant, polished, and ready to become treasured keepsakes.  
-
----
 
 #### Services We Offer  
 
@@ -54,7 +48,6 @@ At **35framesphotography**, we believe in not just documenting events but in wea
 5. **Destination Weddings**  
    We travel far and wide to capture your special day, ensuring the beauty of the venue complements your love story.  
 
----
 
 #### Why Bengaluru Couples Trust Us  
 
@@ -62,7 +55,6 @@ Bengaluru, with its blend of modernity and tradition, provides a picturesque bac
 
 Our portfolio showcases breathtaking wedding moments from across Bengaluru, including lush gardens, heritage sites, and opulent banquet halls. This versatility, combined with our client-centric approach, sets us apart in the competitive market.  
 
----
 
 #### Tips for Choosing the Best Wedding Photographer in Bengaluru  
 
